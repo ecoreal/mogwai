@@ -7,7 +7,8 @@ import { statsLines } from './render.js';
 import { existsSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 
-const VERSION = '0.1.0';
+import { createRequire } from 'node:module';
+const VERSION = createRequire(import.meta.url)('../package.json').version;
 const QUIET = process.env.MOGWAI_QUIET === '1'; // cron mode: facts, no flavor
 const HELP = `🐾 mogwai ${VERSION} — a pet with a git repo for a brain
 
@@ -58,10 +59,12 @@ export async function main(argv) {
     else if (a === '--inherit') flags.inherit = Number(rest[++i]);
     else if (a === '--depth') flags.depth = Number(rest[++i]);
     else if (a === '-h' || a === '--help') flags.help = true;
+    else if (a === '-v' || a === '--version') flags.version = true;
     else flags._.push(a);
   }
   let text = flags._.join(" ");
   const path = brainPath(flags.path);
+  if (flags.version || cmd === '-v' || cmd === '--version') { console.log(VERSION); process.exitCode = 0; return; }
   if (!cmd || flags.help || cmd === '-h' || cmd === '--help' || cmd === 'help') { console.log(HELP); process.exitCode = cmd ? 0 : 1; return; }
 
   if (cmd === 'init') {

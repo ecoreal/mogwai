@@ -31,10 +31,10 @@ Its diary, written by itself (offline template voice):
 ## 60-second demo
 
 ```bash
-npx mogwai-pet init --name Gizmo
-npx mogwai-pet feed "shipped v0.1 today"
-npx mogwai-pet diary
-npx mogwai-pet stats
+npx github:ecoreal/mogwai init --name Gizmo
+npx github:ecoreal/mogwai feed "shipped v0.1 today"
+npx github:ecoreal/mogwai diary
+npx github:ecoreal/mogwai stats
 ```
 
 No API key needed. Works on a plane.
