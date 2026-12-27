@@ -1,6 +1,6 @@
 {
   "name": "mogwai-pet",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "🐾 mogwai — a pet for your terminal, with a git repo for a brain. Memories decay, personality drifts, forgetting is reversible.",
   "type": "module",
   "bin": {

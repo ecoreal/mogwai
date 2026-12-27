@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-12-21)
 
 - 📼 `mogwai feed --tape` now also eats **OpenClaw / pi** `AgentSession` JSONL (`type:'message'` envelopes, `toolCall` blocks, `toolResult` with `isError` → an error step), so the pet reads the same three dialects tape does. A session with two or more failed tools is still a rough night (importance 0.75, tag `lesson`).
 
@@ -15,8 +15,6 @@
 - 🥚 growth stages: egg → hatchling → sprout → young → adult → elder (age+bond gates), a distinct ASCII silhouette per stage; `MOGWAI_BIRTH_OVERRIDE` (days) for demos/tests
 - 💬 chat continuity: follow-ups ("more", "that", "--") ride the previous recall set; failed lookups never clobber it
 - ✍️ 6 new reaction lines (curious/smug/proud)
-
-## Unreleased
 
 - 👁 `mogwai watch` — the pet, alive: full-screen stage art + trait bars + recent diary, breathing every 2s
 - 🔩 `mogwai feed -` reads from stdin (pipe-friendly); empty input fails cleanly
