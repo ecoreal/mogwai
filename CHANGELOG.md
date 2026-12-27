@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **README demo.** A recorded terminal session (`docs/demo.gif`) captured against a synthetic fixture.
+
 ## 0.2.0 (2026-12-21)
 
 - 📼 `mogwai feed --tape` now also eats **OpenClaw / pi** `AgentSession` JSONL (`type:'message'` envelopes, `toolCall` blocks, `toolResult` with `isError` → an error step), so the pet reads the same three dialects tape does. A session with two or more failed tools is still a rough night (importance 0.75, tag `lesson`).

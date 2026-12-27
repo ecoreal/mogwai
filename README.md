@@ -1,21 +1,13 @@
 # 🐾 mogwai
 
+[![CI](https://github.com/ecoreal/mogwai/actions/workflows/ci.yml/badge.svg)](https://github.com/ecoreal/mogwai/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-3fb96f.svg)](LICENSE)
+[![dependencies](https://img.shields.io/badge/dependencies-0-339933)](package.json)
+
 **A pet for your terminal with a git repo for a brain. Memories decay, personality drifts, and forgetting is reversible — and it eats your coding sessions.**
 
-```
-   /\_/\
-  ( o.o )
-   > ^ <   ← Gizmo, feeling curious
+<img src="docs/demo.gif" alt="Terminal recording: mogwai init hatches Gizmo, feed writes a memory, diary shows the entry, stats prints the pet with its trait bars" width="100%">
 
-age: 0 days · memories: 2 (cold: 0) · facts: 1
-growth rings: 5 commits · bond: 5/100
-
-curiosity  ███████████░░░░░░░░░  55%
-courage    █████████░░░░░░░░░░░  44%
-warmth     ██████████░░░░░░░░░░  50%
-sass       ██████░░░░░░░░░░░░░░  31%
-focus      █████████░░░░░░░░░░░  45%
-```
 
 Its diary, written by itself (offline template voice):
 
